@@ -1,0 +1,36 @@
+.container {
+  position: relative;
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  padding: 8px;
+  border-radius: 50%;
+  transition: background 0.2s;
+}
+
+.container:hover {
+  background: #f5f5f5;
+}
+
+.icon {
+  width: 24px;
+  height: 24px;
+  color: #555;
+}
+
+.badge {
+  position: absolute;
+  top: 0;
+  right: 0;
+  background: #e74c3c;
+  color: #fff;
+  border-radius: 50%;
+  width: 20px;
+  height: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transform: translate(4px, -4px);
+}

@@ -1,0 +1,51 @@
+.banner {
+  background: #e8f0fe;
+  border-radius: 8px;
+  padding: 50px 40px;
+  margin-bottom: 40px;
+  position: relative;
+  overflow: hidden;
+}
+
+.banner::before {
+  content: '👟';
+  position: absolute;
+  right: 40px;
+  bottom: -20px;
+  font-size: 180px;
+  opacity: 0.1;
+}
+
+.content {
+  max-width: 600px;
+}
+
+.title {
+  font-size: 36px;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.subtitle {
+  font-size: 18px;
+  color: #666;
+  margin-bottom: 25px;
+  line-height: 1.6;
+}
+
+.button {
+  background: #007bff;
+  color: #fff;
+  border: none;
+  padding: 12px 35px;
+  border-radius: 4px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.button:hover {
+  background: #0056b3;
+}

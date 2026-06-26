@@ -1,0 +1,38 @@
+.container {
+  margin-bottom: 30px;
+}
+
+.list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.button {
+  padding: 8px 20px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  background: #fff;
+  color: #555;
+  font-size: 14px;
+  font-weight: 400;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.button:hover {
+  border-color: #007bff;
+  color: #007bff;
+}
+
+.active {
+  border-color: #007bff;
+  background: #007bff;
+  color: #fff;
+}
+
+.active:hover {
+  background: #0056b3;
+  border-color: #0056b3;
+  color: #fff;
+}
